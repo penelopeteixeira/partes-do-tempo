@@ -499,6 +499,14 @@ body {
 
 }
 
+@media (width >= 1440px) {
+  #tempo-em-curso {
+    max-inline-size: 2016px;
+    /* Mantém os 96px de margem em 1440px e reduz até 48px em 1920px. */
+    padding-inline: max(48px, calc(240px - 10vw));
+  }
+}
+
 @media (width > 900px) and (height <= 720px) {
   #tempo-em-curso { --panel-block-inset: 8px; }
   #tempo-em-curso .tc-window { --text-growth: clamp(1px, min(.36cqw, 1.8dvh - 8.75px), 3.5px); }
